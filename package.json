@@ -1,0 +1,30 @@
+{
+  "name": "contacts-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "dependencies": {
+    "@jworkman-fs/asl": "^1.2.43",
+    "bser": "^2.1.1",
+    "callsites": "^3.1.0",
+    "express": "^5.2.1",
+    "fast-safe-stringify": "^2.1.1",
+    "formidable": "^3.5.4",
+    "jest-docblock": "^30.4.0",
+    "jest-matcher-utils": "^30.4.1",
+    "jest-runtime": "^30.4.2",
+    "jsesc": "^3.1.0",
+    "pirates": "^4.0.7",
+    "test-exclude": "^6.0.0"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@jworkman-fs/wdv-cli": "^1.4.5"
+  }
+}
