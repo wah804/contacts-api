@@ -1,4 +1,4 @@
-// Monkey-patch library exceptions to fix upstream bugs in `@jworkman-fs/asl` package
+
 const contactException = require("@jworkman-fs/asl/src/Exception/contact.js");
 const pagerException = require("@jworkman-fs/asl/src/Exception/pager.js");
 const indexException = require("@jworkman-fs/asl/src/Exception/index.js");

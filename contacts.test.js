@@ -14,12 +14,12 @@ const tests = {
   groups: [
 
     /*
-     * 👉 Server & Resource are both reachable:
-     *    - [✅] Server is reachable 
-     *    - [✅] Resource is reachable 
+     *  Server & Resource are both reachable:
+     *    -  Server is reachable 
+     *    -  Resource is reachable 
      */
     [
-      `🛜 - Is your server & resource reachable?`,
+      ` - Is your server & resource reachable?`,
       [
         [
           `Server is reachable over port 8080`,
@@ -42,14 +42,14 @@ const tests = {
 
 
     /*
-     * 👉 Resource is responding correctly:
-     *    - [✅] Resource content type is set to JSON
-     *    - [✅] JSON response is of type: array
-     *    - [✅] At least one contact is received
-     *    - [✅] Resource is using valid schema
+     * Resource is responding correctly:
+     *    - Resource content type is set to JSON
+     *    - JSON response is of type: array
+     *    - At least one contact is received
+     *    - Resource is using valid schema
      */
     [
-      `🛢️ - Does your resource return proper JSON?`,
+      ` - Does your resource return proper JSON?`,
       [
         // Check the /v1/contacts endpoint exists
         [
@@ -115,13 +115,13 @@ const tests = {
     ],
 
     /*
-     * 👉 Pagination is working correctly:
+     * Pagination is working correctly:
      *
-     *  - [✅] Pagination works with default parameters
-     *  - [✅] Pagination works without default parameters
+     *  - Pagination works with default parameters
+     *  - Pagination works without default parameters
      */
     [
-      `📇 - Was pagination properly implemented on your resource?`,
+      ` - Was pagination properly implemented on your resource?`,
       [
         [
           `Pagination works with default parameters`,
@@ -159,13 +159,13 @@ const tests = {
     ],
 
     /*
-     * 👉 Sorting is working correctly:
+     *  Sorting is working correctly:
      *
-     *  - [✅] Sorting works with default parameters
-     *  - [✅] Sorting works without default parameters
+     *  -  Sorting works with default parameters
+     *  -  Sorting works without default parameters
      */
     [
-      `🔤 - Was sorting properly implemented on your resource?`,
+      ` - Was sorting properly implemented on your resource?`,
       [
         [
           `Sorting works with "lname" both ascending and decending (default and non default directions)`,
@@ -186,13 +186,13 @@ const tests = {
     ],
 
     /*
-     * 👉 Filtering is working correctly:
+     *  Filtering is working correctly:
      *
-     *  - [✅] Filtering works with default parameters
-     *  - [✅] Filtering works without default parameters
+     *  -  Filtering works with default parameters
+     *  -  Filtering works without default parameters
      */
     [
-      `🔍 - Was filtering properly implemented on your resource?`,
+      ` - Was filtering properly implemented on your resource?`,
       [
         [
           `Filtering works with default parameters`,
@@ -223,7 +223,7 @@ const tests = {
     ],
 
     /*
-     *  👉 All CRUD operations are working:
+     *   All CRUD operations are working:
      *
      *  - [] Able to create a new contact 
      *  - [] Able to show a specific contact by its identifier
@@ -231,7 +231,7 @@ const tests = {
      *  - [] Able to delete, or remove a contact by its identifier
      */
     [
-      `💩 - Was CRUD properly implemented on your resource?`,
+      ` - Was CRUD properly implemented on your resource?`,
       [
         [
           `Able to create a new contact`,
