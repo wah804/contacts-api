@@ -8,7 +8,6 @@ const {
   ApiTestingError
 } = require('@jworkman-fs/asl/src/Exception/testing.js')
 const { InvalidContactSchemaError } = require('@jworkman-fs/asl/src/Exception/index.js')
-const { Curl } = require('node-libcurl')
 
 const tests = {
   groups: [
@@ -244,28 +243,16 @@ const tests = {
               phone: '207-555-5555',
               email: 'jworkman@fullsail.com'
             }
-            const curl = new Curl()
             const url = 'http://localhost:8080/v1/contacts'
-            curl.setOpt(Curl.option.URL, url)
-            curl.setOpt(Curl.option.POSTFIELDS, JSON.stringify(data))
-            curl.setOpt(Curl.option.HTTPHEADER, [
-              'Content-Type: application/json'
-            ])
-            await new Promise((resolve, reject) => {
-              curl.on('end', (statusCode, body, headers) => {
-                let locationHeader = ""
-                // Find the Location header from the response
-                for(let i = 0; i < headers.length; i++) {
-                  locationHeader = headers[i]['Location']||""
-                }
-                expect(statusCode).toBe(303)
-                expect(locationHeader).toMatch(/^\/v1\/contacts\/\d+$/)
-                curl.close()
-                resolve()
-              })
-              curl.on('error', curl.close.bind(curl))
-              curl.perform()
+            const response = await axios.post(url, data, {
+              headers: {
+                'Content-Type': 'application/json'
+              },
+              maxRedirects: 0,
+              validateStatus: statusCode => statusCode < 400
             })
+            expect(response.status).toBe(303)
+            expect(response.headers.location).toMatch(/^\/v1\/contacts\/\d+$/)
           }
         ],
         [
